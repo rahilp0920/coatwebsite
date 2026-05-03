@@ -1,0 +1,8 @@
+node_modules
+.env
+.env.local
+.vercel
+data/waitlist.json
+vercel-dev.err.log
+vercel-dev.out.log
+.DS_Store
